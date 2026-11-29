@@ -53,6 +53,7 @@ Your contributions are always welcome!
 - [QA-Pilot](https://github.com/reid41/QA-Pilot) - An interactive chat app that leverages Ollama(or openAI) models for rapid understanding and navigation of GitHub code repository or compressed file resources
 - [HammerAI](https://www.hammerai.com/desktop) - Simple character-chat interface to run LLMs on Windows, Mac, and Linux. Uses Ollama under the hood and is offline, free to chat, and requires zero configuration.
 - [GPTLocalhost](https://gptlocalhost.com/demo/) - A local Word Add-in for you to use local LLM servers in Microsoft Word. Alternative to "Copilot in Word" and much more affordable.
+- [Destiny by Nandai Jewels](https://nandai.org) - Native Swift 6 & Metal 3 macOS 15.0+ Apple Silicon local AI workspace running offline GGUF models in Unified Memory (`78.62 tok/s` decode on M4 Pro), 1-click OpenRouter Keychain PKCE, Official MCP Server (`io.github.karany97/destiny`), and `42.30 GB` of open `.gguf` weights + `CC-BY-4.0` benchmarks on [Hugging Face](https://huggingface.co/nandai-org).
 
 ## Platforms / full solutions
 
