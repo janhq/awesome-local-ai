@@ -86,6 +86,8 @@ Your contributions are always welcome!
 - [code-collator](https://github.com/tawanda-kembo/code-collator): Creates a single markdown file that describes your entire codebase to language models.
 
 ## User Tools
+
+- [aiFetchly](https://github.com/robertzengcn/aiFetchly) - Open-source, local-first desktop AI agent for business automation: research, document processing, customer communication, scheduled workflows, plugins, and a local knowledge base. Free Community edition; Plus from $10/mo.
 - [llmcord.py](https://github.com/jakobdylanc/discord-llm-chatbot) - Discord LLM Chatbot - Talk to LLMs with your friends!
 
 ## Agents
