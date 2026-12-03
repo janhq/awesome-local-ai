@@ -1,0 +1,4 @@
+{
+  "section": "Added",
+  "entry": "[Knovum](https://github.com/madebyzan/knovum), a desktop knowledge workspace with on-device transcription, embedding and OCR over whisper.cpp, Qwen3 and Candle, plus a loopback MCP server, for macOS and Windows."
+}

@@ -1,0 +1,61 @@
+{
+  "id": "knovum",
+  "name": "Knovum",
+  "repository": "https://github.com/madebyzan/knovum",
+  "description": "Desktop knowledge workspace where notes, PDFs and recordings are indexed on device and answers cite the page, paragraph or timestamp.",
+  "category": "applications",
+  "use_cases": [
+    "chat-with-models",
+    "extend-agents"
+  ],
+  "platforms": [
+    "macos",
+    "windows"
+  ],
+  "hardware": [
+    "apple-silicon",
+    "cpu"
+  ],
+  "local_mode": "local",
+  "compatibility": [
+    "Transcribes audio and video on device with the bundled whisper.cpp worker or Qwen3-ASR through audio.cpp with Silero VAD, and stores speaker labels with timestamped segments.",
+    "Indexes the library with Qwen3-Embedding-0.6B through Candle and ONNX Runtime, so keyword and semantic search need no model server; embeddings and transcription use Metal on Apple Silicon.",
+    "Serves OCR, speech synthesis and image tools from on-device models, and answers or generation run on a configured provider, including Ollama and any OpenAI-compatible endpoint.",
+    "Publishes the Space over a loopback-only MCP server and connects outbound MCP servers as agent extensions."
+  ],
+  "limitations": [
+    "Release builds cover macOS 14+ on Apple Silicon and Intel and Windows 10 version 2004+ x64; Linux and Windows ARM are outside the release scope.",
+    "On-device capabilities download their model weights on first use rather than during installation, and a missing model is reported before the feature runs.",
+    "AI answers and generated content need a model connection, local or cloud; editing, organization, search, transcription and OCR work without one.",
+    "Desktop builds send one anonymous app-start event per installation per UTC day by default, carrying an installation UUID, app version, platform and event name, with an opt-out on the About settings page.",
+    "The library is single-user and local, with no sync service or shared workspace.",
+    "Release packaging generates signed updater artifacts, and the update endpoint and signing key come from release CI configuration rather than source control, so in-app update behavior depends on how a given release was published."
+  ],
+  "license": {
+    "spdx": "MIT",
+    "url": "https://raw.githubusercontent.com/madebyzan/knovum/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/LICENSE"
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/madebyzan/knovum/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/README.md",
+      "note": "System-wide dictation, the on-device capability table with its engines, Ollama and OpenAI-compatible providers, and the loopback MCP server."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/madebyzan/knovum/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/docs/analytics.md",
+      "note": "Desktop analytics event schema, default-on daily app_started send, Settings opt-out, and 90-day retention."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/madebyzan/knovum/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/docs/platform-matrix.md",
+      "note": "Supported release targets and the exclusion of Linux and Windows ARM."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/madebyzan/knovum/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/docs/local-models.md",
+      "note": "Bundled inference worker, fixed Qwen3 embedding identity, Metal acceleration, and on-demand model preparation."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/madebyzan/knovum/67abd73cdb7f451183bcc4f7d9ea743d61b2f006/docs/packaging.md",
+      "note": "Updater artifact generation for production releases, updater endpoint and signing keys supplied by release CI, and updater-disabled QA packages."
+    }
+  ],
+  "last_reviewed": "2026-12-03"
+}
