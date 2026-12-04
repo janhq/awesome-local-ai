@@ -78,6 +78,7 @@ Your contributions are always welcome!
 - [LlamaIndex](https://www.llamaindex.ai/) - A data framework for building LLM applications over external data.
 - [Phoenix](https://phoenix.arize.com/) - Open-source tool for ML observability that runs in your notebook environment, by Arize. Monitor and fine tune LLM, CV and tabular models.
 - [trypromptly](https://trypromptly.com/) - Create AI Apps & Chatbots in Minutes.
+- [SPDX Licenses MCP](https://github.com/theluckystrike/spdx-oss-licenses-compliance-mcp) - Open-source Model Context Protocol server for querying SPDX license identifiers, OSI and FSF approval status, and compliance exceptions.
 - [BentoML](https://www.bentoml.com/) - BentoML is the platform for software engineers to build AI products.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Call all LLM APIs using the OpenAI format.
 - [Tune Studio](https://studio.tune.app/playground) - Playground for software developers to finetune and deploy large language models.
