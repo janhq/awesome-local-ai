@@ -29,6 +29,8 @@ Your contributions are always welcome!
 | [LoRAX](https://github.com/predibase/lorax)                     | - Multi-LoRA inference server that scales to 1000s of fine-tuned LLMs                | Safetensor / AWQ / GPTQ | GPU             | ❌  | Python/Rust | Text-Gen      |
 | [text-generation-inference](https://github.com/huggingface/text-generation-inference)| - Inference serving toolbox with optimized kernels for each LLM architecture                | Safetensors / AWQ / GPTQ | Both             | ❌  | Python/Rust | Text-Gen      |
 
+| [LocalKVFlash](https://github.com/jfson/LocalKVFlash) | - SSD-backed KV-cache & cold-table offloading (0 weight drift, 0 B exit) + 6-tier lossless speculative decoding (DFlash2/MTP/EAGLE-3/N-gram) with OpenAI/Ollama APIs & macOS App | MLX / GGUF | Both | ✅ | Python/Swift/TS | Text-Gen |
+
 ## Inference UI
 
 - [oobabooga](https://github.com/oobabooga/text-generation-webui) - A Gradio web UI for Large Language Models.
