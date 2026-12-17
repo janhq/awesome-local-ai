@@ -87,6 +87,7 @@ Your contributions are always welcome!
 
 ## User Tools
 - [llmcord.py](https://github.com/jakobdylanc/discord-llm-chatbot) - Discord LLM Chatbot - Talk to LLMs with your friends!
+- [Cadenza](https://github.com/DragonKingIO/Cadenza-voice) - Hold Option to dictate and release to insert text on macOS. Speech recognition runs locally with sherpa-onnx, with optional translation via Ollama.
 
 ## Agents
 
