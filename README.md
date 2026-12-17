@@ -86,6 +86,7 @@ Your contributions are always welcome!
 - [code-collator](https://github.com/tawanda-kembo/code-collator): Creates a single markdown file that describes your entire codebase to language models.
 
 ## User Tools
+- [Deixa](https://github.com/paulopierrondi/deixa) - Local-first MIT macOS meeting copilot using whisper.cpp, Ollama (Gemma 4), offline Apple Vision OCR, and pure-SVG diagrams.
 - [llmcord.py](https://github.com/jakobdylanc/discord-llm-chatbot) - Discord LLM Chatbot - Talk to LLMs with your friends!
 
 ## Agents
