@@ -122,7 +122,7 @@ Your contributions are always welcome!
 - [AlpacaEval Leaderboard](https://tatsu-lab.github.io/alpaca_eval/) - An Automatic Evaluator for Instruction-following Language Models.
 - [LLM-Leaderboard-streamlit](https://llm-leaderboard.streamlit.app/) - A joint community effort to create one central leaderboard for LLMs.
 - [lmsys.org](https://chat.lmsys.org/) - Benchmarking LLMs in the Wild with Elo Ratings.
-
+- [Local AI Hardware Lab](https://localaihardware.dev/) - Interactive LLM VRAM & KV-cache calculator with an open-weight Pareto benchmark leaderboard (GPQA, MMLU-Pro, LiveCodeBench vs. GPU/Mac tok/s).
 ## Research
 
 - Attention Is All You Need (2017): Presents the original transformer model. it helps with sequence-to-sequence tasks, such as machine translation. [[Paper]](https://arxiv.org/abs/1706.03762)
