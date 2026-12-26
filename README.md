@@ -87,6 +87,7 @@ Your contributions are always welcome!
 
 ## User Tools
 - [llmcord.py](https://github.com/jakobdylanc/discord-llm-chatbot) - Discord LLM Chatbot - Talk to LLMs with your friends!
+- [Ouba Labs Story-to-Audiobook Studio](https://github.com/ouba-studio/ouba-extensions) - Browser-local Kokoro-82M WebGPU multi-voice EPUB/DOCX audiobook studio & MIT extensions (zero upload, 16-bit WAV export; [live app](https://www.ouba.art/tools/story-to-audiobook)).
 
 ## Agents
 
