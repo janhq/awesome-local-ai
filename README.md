@@ -59,6 +59,7 @@ Your contributions are always welcome!
 - [H2OAI](https://h2o.ai/#tabs-320f3fc63d-item-aa19ad7787-tab) - H2OGPT The fastest, most accurate AI Cloud Platform.
 - [BentoML](https://github.com/bentoml/BentoML) - BentoML is a framework for building reliable, scalable, and cost-efficient AI applications.
 - [Predibase](https://predibase.com/) - Serverless LoRA Fine-Tuning and Serving for LLMs.
+- [Can I Run This LLM?](https://github.com/Jybzer/can-i-run-llm) - Physics-based VRAM, GQA/MLA KV-Cache & token/s calculator ([Web Matrix](https://can-i-run-llm.j-regnier3107.workers.dev) + zero-dependency `npx can-i-run-this-llm` local GPU/Mac detector) with ready-to-run Ollama & `llama.cpp` flags.
 
 ## Developer tools
 
