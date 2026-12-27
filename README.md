@@ -87,6 +87,7 @@ Your contributions are always welcome!
 
 ## User Tools
 - [llmcord.py](https://github.com/jakobdylanc/discord-llm-chatbot) - Discord LLM Chatbot - Talk to LLMs with your friends!
+- [Pippa](https://github.com/tschnorpfeil/pippa) - Free, MIT-licensed native macOS local AI agent (Swift 6 / oMLX / Pi) that organizes files, drafts Apple Mail replies, creates Calendar events, and supports 1-click Undo without Full Disk Access.
 
 ## Agents
 
