@@ -87,6 +87,7 @@ Your contributions are always welcome!
 
 ## User Tools
 - [llmcord.py](https://github.com/jakobdylanc/discord-llm-chatbot) - Discord LLM Chatbot - Talk to LLMs with your friends!
+- [WhisperDesk](https://whisperdesk-five.vercel.app) - Browser-based offline Whisper audio & meeting transcriber running locally via WebGPU/WASM (zero uploads) with SRT, VTT, and Markdown export.
 
 ## Agents
 
