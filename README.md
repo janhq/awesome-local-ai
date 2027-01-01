@@ -84,6 +84,7 @@ Your contributions are always welcome!
 - [Langfuse](https://langfuse.com/) - Open-source LLM monitoring platform that helps teams collaboratively debug, analyze, and iterate on their LLM applications. [#opensource](https://github.com/langfuse/langfuse)
 - [Shell-Pilot](https://github.com/reid41/shell-pilot) - Interact with LLM using Ollama models(or openAI, mistralAI)via pure shell scripts on your Linux(or MacOS) system, enhancing intelligent system management without any dependencies
 - [code-collator](https://github.com/tawanda-kembo/code-collator): Creates a single markdown file that describes your entire codebase to language models.
+- [KRouter Memory](https://github.com/krouter-memory/KRouter) - 100%-offline permanent Markdown + Git memory & MCP server shared by all your personal AIs (optional Obsidian UI), with passive recall, zero write-time LLM tokens, Git-tracked supersession (hides superseded rules), and a local llama.cpp refusal gate (`KRouter-Gate-2B`).
 
 ## User Tools
 - [llmcord.py](https://github.com/jakobdylanc/discord-llm-chatbot) - Discord LLM Chatbot - Talk to LLMs with your friends!
